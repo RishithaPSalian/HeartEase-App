@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "309762934487",
+    "project_id": "hearteaseapp-5bdfc",
+    "storage_bucket": "hearteaseapp-5bdfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309762934487:android:358f6d967f183ffd7a1292",
+        "android_client_info": {
+          "package_name": "com.example.heart_ease_ambulance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTYObf_Ey2ensGyEz91jRmrx7VMAXBQa0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
